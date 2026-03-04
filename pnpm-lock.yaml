@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@better-webhook/nextjs':
+        specifier: ^0.11.3
+        version: 0.11.3(next@16.1.6(@babel/core@7.29.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))
       next:
         specifier: 16.1.6
         version: 16.1.6(@babel/core@7.29.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -118,6 +121,16 @@ packages:
   '@babel/types@7.29.0':
     resolution: {integrity: sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==}
     engines: {node: '>=6.9.0'}
+
+  '@better-webhook/core@0.11.3':
+    resolution: {integrity: sha512-6kpQAiP5Lo3VfDK/xF6yCH1dykqfmjbfS0lIXeiohyRh37HP9kfZtA4yLr0/f4pa1yIkw/D1Dv3mDKANzh7Wpw==}
+    engines: {node: '>=18'}
+
+  '@better-webhook/nextjs@0.11.3':
+    resolution: {integrity: sha512-7n2+vSj0exD/NDUVxtFXZ8FTvCLWRGp7Sxs/clmQ0xww94YgsPkZyOighSs2swMGC7QmuJ4f9Z3fEJXyCcQmbw==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      next: ^13.0.0 || ^14.0.0 || ^15.0.0 || >=16.0.7 <17.0.0
 
   '@emnapi/core@1.8.1':
     resolution: {integrity: sha512-AvT9QFpxK0Zd8J0jopedNm+w/2fIzvtPKPjqyw9jwvBaReTTqPBk9Hixaz7KbjimP+QNz605/XnjFcDAL2pqBg==}
@@ -2028,6 +2041,15 @@ snapshots:
     dependencies:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.28.5
+
+  '@better-webhook/core@0.11.3':
+    dependencies:
+      zod: 4.3.6
+
+  '@better-webhook/nextjs@0.11.3(next@16.1.6(@babel/core@7.29.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))':
+    dependencies:
+      '@better-webhook/core': 0.11.3
+      next: 16.1.6(@babel/core@7.29.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
 
   '@emnapi/core@1.8.1':
     dependencies:
